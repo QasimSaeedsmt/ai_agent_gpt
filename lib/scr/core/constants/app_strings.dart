@@ -1,0 +1,274 @@
+// frontend/lib/src/core/constants/app_strings.dart
+
+/// Application string constants for internationalization and consistent text usage
+class AppStrings {
+  static const String appName = 'Multi-Tenant AI Agent';
+  static const String appTagline = 'Intelligent Communication Platform';
+  static const String appDescription = 'A comprehensive multi-tenant AI-powered communication and lead management platform';
+
+  // Common Strings
+  static const String ok = 'OK';
+  static const String cancel = 'Cancel';
+  static const String yes = 'Yes';
+  static const String no = 'No';
+  static const String save = 'Save';
+  static const String delete = 'Delete';
+  static const String edit = 'Edit';
+  static const String update = 'Update';
+  static const String create = 'Create';
+  static const String submit = 'Submit';
+  static const String confirm = 'Confirm';
+  static const String dismiss = 'Dismiss';
+  static const String retry = 'Retry';
+  static const String skip = 'Skip';
+  static const String next = 'Next';
+  static const String previous = 'Previous';
+  static const String finish = 'Finish';
+  static const String search = 'Search';
+  static const String filter = 'Filter';
+  static const String sort = 'Sort';
+  static const String refresh = 'Refresh';
+  static const String loading = 'Loading...';
+  static const String processing = 'Processing...';
+  static const String success = 'Success';
+  static const String error = 'Error';
+  static const String warning = 'Warning';
+  static const String info = 'Information';
+  static const String attention = 'Attention';
+  static const String requiredField = 'Required field';
+  static const String optional = 'Optional';
+  static const String unknown = 'Unknown';
+  static const String notAvailable = 'N/A';
+  static const String none = 'None';
+  static const String all = 'All';
+  static const String select = 'Select';
+  static const String unselect = 'Unselect';
+  static const String expand = 'Expand';
+  static const String collapse = 'Collapse';
+  static const String more = 'More';
+  static const String less = 'Less';
+  static const String open = 'Open';
+  static const String close = 'Close';
+  static const String start = 'Start';
+  static const String stop = 'Stop';
+  static const String pause = 'Pause';
+  static const String resume = 'Resume';
+  static const String restart = 'Restart';
+  static const String enable = 'Enable';
+  static const String disable = 'Disable';
+  static const String activate = 'Activate';
+  static const String deactivate = 'Deactivate';
+  static const String show = 'Show';
+  static const String hide = 'Hide';
+  static const String view = 'View';
+  static const String preview = 'Preview';
+  static const String download = 'Download';
+  static const String upload = 'Upload';
+  static const String import = 'Import';
+  static const String export = 'Export';
+  static const String share = 'Share';
+  static const String copy = 'Copy';
+  static const String paste = 'Paste';
+  static const String cut = 'Cut';
+  static const String undo = 'Undo';
+  static const String redo = 'Redo';
+  static const String zoomIn = 'Zoom In';
+  static const String zoomOut = 'Zoom Out';
+  static const String rotate = 'Rotate';
+  static const String crop = 'Crop';
+  static const String adjust = 'Adjust';
+  static const String settings = 'Settings';
+  static const String preferences = 'Preferences';
+  static const String configuration = 'Configuration';
+  static const String customize = 'Customize';
+  static const String manage = 'Manage';
+  static const String administer = 'Administer';
+  static const String supervise = 'Supervise';
+  static const String monitor = 'Monitor';
+  static const String track = 'Track';
+  static const String analyze = 'Analyze';
+  static const String report = 'Report';
+  static const String dashboard = 'Dashboard';
+  static const String overview = 'Overview';
+  static const String summary = 'Summary';
+  static const String details = 'Details';
+  static const String statistics = 'Statistics';
+  static const String metrics = 'Metrics';
+  static const String kpis = 'KPIs';
+  static const String insights = 'Insights';
+  static const String trends = 'Trends';
+  static const String patterns = 'Patterns';
+  static const String alerts = 'Alerts';
+  static const String notifications = 'Notifications';
+  static const String messages = 'Messages';
+  static const String calls = 'Calls';
+  static const String leads = 'Leads';
+  static const String contacts = 'Contacts';
+  static const String accounts = 'Accounts';
+  static const String deals = 'Deals';
+  static const String opportunities = 'Opportunities';
+  static const String tasks = 'Tasks';
+  static const String events = 'Events';
+  static const String calendar = 'Calendar';
+  static const String schedule = 'Schedule';
+  static const String timeline = 'Timeline';
+  static const String history = 'History';
+  static const String log = 'Log';
+  static const String record = 'Record';
+  static const String documentation = 'Documentation';
+  static const String help = 'Help';
+  static const String support = 'Support';
+  static const String feedback = 'Feedback';
+  static const String bugReport = 'Bug Report';
+  static const String featureRequest = 'Feature Request';
+  static const String about = 'About';
+  // Authentication Strings
+  static const String login = 'Login';
+  static const String signUp = 'Sign Up';
+  static const String email = 'Email';
+  static const String password = 'Password';
+  static const String confirmPassword = 'Confirm Password';
+  static const String forgotPassword = 'Forgot Password?';
+  static const String resetPassword = 'Reset Password';
+  static const String dontHaveAccount = 'Don\'t have an account? ';
+  static const String alreadyHaveAccount = 'Already have an account? ';
+  static const String orContinueWith = 'Or continue with';
+  static const String loginSuccess = 'Login successful';
+  static const String signupSuccess = 'Account created successfully';
+  static const String passwordResetSent = 'Password reset email sent';
+  static const String invalidEmail = 'Please enter a valid email address';
+  static const String invalidPassword = 'Password must be at least 8 characters';
+  static const String passwordsDontMatch = 'Passwords do not match';
+  static const String emailRequired = 'Email is required';
+  static const String passwordRequired = 'Password is required';
+  static const String nameRequired = 'Name is required';
+  static const String companyRequired = 'Company name is required';
+
+  // Dashboard Strings
+  static const String home = 'Home';
+  static const String recentActivity = 'Recent Activity';
+  static const String markAllAsRead = 'Mark all as read';
+  static const String noNotifications = 'No notifications';
+  static const String totalCalls = 'Total Calls';
+  static const String totalMessages = 'Total Messages';
+  static const String newLeads = 'New Leads';
+  static const String conversionRate = 'Conversion Rate';
+
+  // Calls Strings
+  static const String callHistory = 'Call History';
+  static const String callDetail = 'Call Detail';
+  static const String makeCall = 'Make Call';
+  static const String incomingCall = 'Incoming Call';
+  static const String outgoingCall = 'Outgoing Call';
+  static const String missedCall = 'Missed Call';
+  static const String callDuration = 'Duration';
+  static const String callRecording = 'Recording';
+  static const String addNote = 'Add Note';
+  static const String callNotes = 'Call Notes';
+  static const String noCalls = 'No calls found';
+  static const String filterCalls = 'Filter Calls';
+  static const String allCalls = 'All Calls';
+  static const String missedCalls = 'Missed Calls';
+  static const String recordedCalls = 'Recorded Calls';
+
+  // Messages Strings
+  static const String inbox = 'Inbox';
+  static const String compose = 'Compose';
+  static const String send = 'Send';
+  static const String sent = 'Sent';
+  static const String received = 'Received';
+  static const String draft = 'Draft';
+  static const String messageTemplates = 'Templates';
+  static const String newMessage = 'New Message';
+  static const String typeMessage = 'Type a message...';
+  static const String noMessages = 'No messages';
+  static const String noConversations = 'No conversations';
+  static const String conversationWith = 'Conversation with';
+
+  // Leads Strings
+  static const String leadManagement = 'Lead Management';
+  static const String leadDetail = 'Lead Detail';
+  static const String createLead = 'Create Lead';
+  static const String editLead = 'Edit Lead';
+  static const String leadName = 'Lead Name';
+  static const String leadPhone = 'Phone';
+  static const String leadEmail = 'Email';
+  static const String leadCompany = 'Company';
+  static const String leadStatus = 'Status';
+  static const String leadSource = 'Source';
+  static const String leadNotes = 'Notes';
+  static const String assignTo = 'Assign To';
+  static const String followUpDate = 'Follow-up Date';
+  static const String newLead = 'New';
+  static const String contacted = 'Contacted';
+  static const String qualified = 'Qualified';
+  static const String converted = 'Converted';
+  static const String closed = 'Closed';
+  static const String noLeads = 'No leads found';
+
+  // Settings Strings
+  static const String profile = 'Profile';
+  static const String account = 'Account';
+  static const String billing = 'Billing';
+  static const String appearance = 'Appearance';
+  static const String language = 'Language';
+  static const String notificationsSettings = 'Notifications';
+  static const String privacy = 'Privacy';
+  static const String logout = 'Logout';
+  static const String darkMode = 'Dark Mode';
+  static const String lightMode = 'Light Mode';
+  static const String systemDefault = 'System Default';
+  static const String saveChanges = 'Save Changes';
+  static const String changesSaved = 'Changes saved successfully';
+
+  // Analytics Strings
+  static const String analytics = 'Analytics';
+  static const String reports = 'Reports';
+  static const String performance = 'Performance';
+  static const String generateReport = 'Generate Report';
+  static const String exportData = 'Export Data';
+  static const String dateRange = 'Date Range';
+  static const String today = 'Today';
+  static const String yesterday = 'Yesterday';
+  static const String last7Days = 'Last 7 Days';
+  static const String last30Days = 'Last 30 Days';
+  static const String thisMonth = 'This Month';
+  static const String lastMonth = 'Last Month';
+  static const String customRange = 'Custom Range';
+
+  // AI Configuration Strings
+  static const String aiConfiguration = 'AI Configuration';
+  static const String voiceSettings = 'Voice Settings';
+  static const String responseTemplates = 'Response Templates';
+  static const String workflows = 'Workflows';
+  static const String voiceClone = 'Voice Clone';
+  static const String trainVoiceModel = 'Train Voice Model';
+  static const String testVoice = 'Test Voice';
+  static const String createTemplate = 'Create Template';
+  static const String templateName = 'Template Name';
+  static const String templateContent = 'Content';
+  static const String triggers = 'Triggers';
+  static const String addTrigger = 'Add Trigger';
+  static const String voiceProfile = 'Voice Profile';
+  static const String createWorkflow = 'Create Workflow';
+  static const String workflowName = 'Workflow Name';
+  static const String workflowSteps = 'Steps';
+
+  // Common Strings
+  static const String apply = 'Apply';
+  static const String clear = 'Clear';
+  static const String invalidInput = 'Invalid input';
+  static const String noInternet = 'No internet connection';
+  static const String tryAgain = 'Please try again';
+  static const String serverError = 'Server error occurred';
+  static const String unauthorized = 'Unauthorized access';
+  static const String notFound = 'Resource not found';
+  static const String timeout = 'Request timeout';
+  static const String unknownError = 'Unknown error occurred';
+
+  // Format Strings
+  static String charactersLeft(int count) => '$count characters left';
+  static String itemsSelected(int count) => '$count items selected';
+  static String totalItems(int count) => 'Total: $count';
+  static String pageInfo(int current, int total) => '$current of $total';
+}
